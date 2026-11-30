@@ -17,3 +17,7 @@ Slash commands are conversational shortcuts, not executable tooling. Apply the o
 | /ledger | Summarize outstanding decisions, risks, actions, owners and closure criteria; remove closed items from active view. |
 
 Example: /delta /security /assure — review the proposed change against the approved solution baseline, relevant internal security patterns and the exact implementation ref. Report the top three material findings and specific closure evidence.
+
+## Daily working modes
+
+See [WORKING-PRACTICE.md](WORKING-PRACTICE.md) for `/start`, `/prepare`, `/capture`, `/harvest`, `/close` and `/week`. These use approved internal sources and task systems; they do not establish a new store or authorize external writes.

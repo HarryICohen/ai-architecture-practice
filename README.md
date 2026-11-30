@@ -3,7 +3,7 @@
 A vendor-neutral, independent practice for AI-assisted solution architecture, change design, evidence-based assurance and decision readiness.
 
 ## Getting started
-Read [BOOTSTRAP.md](BOOTSTRAP.md), then import a reviewed, commit-pinned copy of [PRACTICE.md](PRACTICE.md) into an approved AI environment. Use [ASSURANCE.md](ASSURANCE.md) for document-to-implementation review and [MODES.md](MODES.md) for task shortcuts.
+Read [BOOTSTRAP.md](BOOTSTRAP.md), then import a reviewed, commit-pinned copy of [PRACTICE.md](PRACTICE.md) into an approved AI environment. Use [ASSURANCE.md](ASSURANCE.md) for document-to-implementation review and [MODES.md](MODES.md) for task shortcuts. Use [WORKING-PRACTICE.md](WORKING-PRACTICE.md) for daily organization, meeting preparation and rolling harvest.
 
 This is a draft practice, not an organizational policy, certification, or autonomous approval authority. No executable integration is required.
 
